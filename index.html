@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body>
+    <div class="fullblock">
+      <div class="leftblock">
+        <div class="mortgageCalc">
+          <span class="lefttext">Mortgage Calculator</span>
+          <span class="righttext">Clear All</span>
+        </div>
+        <form>
+          <label for="amount">Mortgage Amount</label><br />
+          <div class="first">
+            <span class="currency">&pound;</span>
+            <input type="text" id="amount" /><br />
+          </div>
+
+          <div class="second">
+            <div class="left">
+              <label for="years">Mortgage Term</label><br />
+              <div class="unit">
+                <input type="text" id="years" /><span class="side"> years</span>
+              </div>
+            </div>
+
+            <div class="right">
+              <label for="interest">Interest Rate</label><br />
+              <div class="unit">
+                <input type="text" id="interest" /><span class="side">%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="third">
+            <label for="mortgageType">Mortgage Type</label><br />
+
+            <span class="choice">
+              <input
+                id="repayment"
+                type="radio"
+                name="mortgageType"
+                value="repayment"
+                checked
+              />
+              <label for="repayment">Repayment</label><br />
+            </span>
+            <span class="choice"
+              ><input
+                id="interestOnly"
+                type="radio"
+                name="mortgageType"
+                value="interestOnly"
+              />
+              <label for="interestOnly">Interest Only</label></span
+            >
+          </div>
+        </form>
+        <button onclick="calculateMortgage()">
+          <img src="assets\images\icon-calculator.svg" alt="" />Calculate
+          Repayments
+        </button>
+      </div>
+
+      <!-- Empty results start -->
+      <div class="rightblock">
+        <div id="result">
+          <img
+            src="assets\images\illustration-empty.svg"
+            alt="illustration-empty"
+          />
+          <div class="reveal">Results shown here</div>
+          <p>
+            Complete the form and click “calculate repayments” to see what your
+            monthly repayments would be.
+          </p>
+        </div>
+
+        <!-- Empty results end -->
+
+        <!-- Completed results start -->
+      </div>
+    </div>
+
+    <!-- Completed results end -->
+
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>

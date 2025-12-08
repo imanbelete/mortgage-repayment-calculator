@@ -1,0 +1,226 @@
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+body {
+  background-color: hsl(202, 86%, 94%);
+  font-family: "Plus Jakarta Sans";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.fullblock {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+  width: 625px;
+  margin: auto;
+}
+.rightblock {
+  background-color: hsl(202, 55%, 16%);
+  width: 50%;
+  padding: 0 20px;
+  color: white;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  border-radius: 15px;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 50px;
+}
+img {
+  width: 100px;
+  height: 100px;
+}
+.reveal {
+  font-weight: 700;
+}
+p {
+  color: hsl(203, 41%, 72%);
+  font-size: 11px;
+  line-height: 1.5;
+}
+.completed_results {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 20px 10px;
+  align-self: flex-start;
+}
+#payment_box {
+  background-color: hsl(203, 64%, 10%);
+  border-radius: 5px;
+  padding: 10px;
+  border-top: 2px solid hsl(61, 70%, 52%);
+}
+.payment {
+  color: hsl(203, 41%, 72%);
+  font-size: 11px;
+}
+#payment_box #monthlyrepay {
+  color: hsl(61, 70%, 52%);
+  font-weight: bold;
+  font-size: 40px;
+  line-height: 0;
+  margin-top: 30px;
+}
+#horizontal_line {
+  margin-bottom: 15px;
+  background-color: hsla(203, 41%, 72%, 0.256);
+  height: 1px;
+}
+#totalrepay {
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 0;
+}
+.leftblock {
+  padding: 20px;
+  width: 250px;
+}
+
+.mortgageCalc {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  margin: 0 auto;
+}
+.righttext {
+  font-size: 12px;
+  font-weight: 500;
+  text-decoration: underline;
+}
+label {
+  display: inline-block;
+  font-size: x-small;
+  color: hsl(200, 24%, 40%);
+  font-weight: 500;
+  margin-top: 20px;
+}
+input {
+  padding: 5px;
+  border-radius: 3px;
+  border: 1px solid;
+}
+input:focus {
+  outline: none;
+}
+.first {
+  display: flex;
+  border: 1px solid hsl(200, 24%, 40%);
+  border-radius: 3px;
+  margin-top: 5px;
+}
+.currency {
+  display: flex;
+  align-items: center;
+  font-size: small;
+  font-weight: 700;
+  background-color: hsl(202, 86%, 94%);
+  padding: 0 10px;
+  color: hsl(200, 24%, 40%);
+  border-top-left-radius: 1px;
+  border-bottom-left-radius: 1px;
+}
+.first:focus-within {
+  border-color: hsl(61, 70%, 52%);
+}
+.first:focus-within .currency {
+  background-color: hsl(61, 70%, 52%);
+  color: hsl(202, 55%, 16%);
+}
+#amount {
+  border: none;
+  flex: 1;
+}
+.second {
+  display: flex;
+  gap: 15px;
+  width: 50%;
+}
+.second input {
+  width: 73px;
+}
+.unit {
+  display: flex;
+  margin-top: 5px;
+  border: 1px solid hsl(200, 24%, 40%);
+  border-radius: 3px;
+}
+.unit input {
+  border: none;
+}
+.side {
+  display: flex;
+  align-items: center;
+  font-size: 10px;
+  color: hsl(200, 24%, 40%);
+  font-weight: 700;
+  background-color: hsl(202, 86%, 94%);
+  padding: 0 7px;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+}
+.choice label {
+  font-weight: 700;
+  color: hsl(202, 55%, 16%);
+}
+.third {
+  margin-bottom: 5px;
+}
+.choice {
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  border: 1px solid hsl(200, 24%, 40%);
+  flex: 1;
+  width: 240px;
+  padding: 5px;
+  margin-bottom: 5px;
+  border-radius: 3px;
+  gap: 5px;
+}
+.choice:focus-within {
+  background-color: hsl(61, 70%, 52%, 0.2);
+  border-color: hsl(61, 70%, 52%);
+}
+.choice:hover {
+  border-color: hsl(61, 70%, 52%);
+}
+.choice input {
+  accent-color: hsl(61, 70%, 52%);
+  background-color: hsl(61, 70%, 52%);
+}
+.choice label {
+  display: inline-block;
+  margin-top: 0;
+}
+button {
+  margin: 20px 0;
+  padding: 10px;
+  border-radius: 20px;
+  width: 220px;
+  font-size: small;
+  background-color: hsl(61, 70%, 52%);
+  border: none;
+  font-weight: 700;
+  color: hsl(202, 55%, 16%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button:hover {
+  background-color: hsl(61, 70%, 52%, 0.5);
+}
+button img {
+  padding: 0 10px;
+  width: 20px;
+  height: 20px;
+}
